@@ -1,0 +1,23 @@
+import random
+
+items = ['apple', 'banana', 'orange', 'grape', 'watermelon']
+random.shuffle(items)
+print(items)
+
+number = random.randint(1, 100)
+print("Random number:", number) 
+
+names = ['Alice', 'Bob', 'Charlie', 'David']
+chosen_name = random.choice(names)
+print("Chosen name:", chosen_name)
+
+for i in range(5):
+    print(random.uniform(1, 10))
+
+for _ in range(5):
+    print(random.randrange(0, 100, 5))
+
+matrix = [[random.randint(1, 10) for _ in range(3)] for _ in range(3)]
+print("Random matrix:")
+for row in matrix:
+    print(row)
